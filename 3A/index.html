@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>BelajarPas – Cari tahu gaya belajarmu</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>BelajarPas – Kenali gaya belajarmu dalam 3 menit</title>
     <meta name="description"
-        content="Kuis singkat untuk siswa SMA dan mahasiswa: kenali gaya belajarmu (visual, auditori, atau kinestetik) dan dapatkan tips belajarnya.">
+        content="Kuis singkat untuk siswa SMA dan mahasiswa: kenali gaya belajarmu dan dapatkan tips belajarnya.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -16,84 +16,88 @@
 </head>
 
 <body>
-    <header class="wrap nav"><a class="logo" href="index.html">Belajar<span>Pas</span></a></header>
+    <div class="wrap">
+        <a class="logo" href="index.html" style="color:inherit;text-decoration:none">Belajar<span>Pas</span></a>
 
-    <main>
-        <section class="wrap hero">
+        <header class="hero">
             <div>
-                <h1>Belajar jadi lebih <mark>pas</mark> kalau kamu kenal caramu.</h1>
-                <p class="lead">Jawab 8 pertanyaan singkat tentang kebiasaan belajarmu. Kamu akan tahu apakah kamu
-                    cenderung visual, auditori, atau kinestetik, plus tips yang bisa langsung dicoba malam ini.</p>
+                <h1>Belajar sudah lama, tapi tidak nempel? Mungkin caranya yang belum <mark>pas</mark>.</h1>
+                <p class="lead">Jawab 8 pertanyaan singkat dan kenali gaya belajarmu: visual, auditori, atau kinestetik.
+                    Kamu langsung dapat tips yang bisa dicoba malam ini.</p>
                 <a class="btn" href="kuis.html">Mulai kuis</a>
-                <ul class="chips">
-                    <li>8 pertanyaan</li>
-                    <li>Sekitar 3 menit</li>
-                    <li>Gratis</li>
-                </ul>
+                <p class="small">Gratis, sekitar 3 menit, tanpa daftar akun.</p>
             </div>
-            <div class="card preview" aria-hidden="true">
-                <div class="meta"><span>Pertanyaan 3 dari 8</span><span>Tidak ada jawaban salah</span></div>
-                <div class="prog"><i style="width:37.5%"></i></div>
-                <p class="q">Kamu mau paham materi baru. Apa yang pertama kamu cari?</p>
-                <div class="opt">Video atau diagram yang menjelaskannya</div>
-                <div class="opt on">Teman untuk diajak membahas</div>
-                <div class="opt">Soal latihan untuk langsung dicoba</div>
+            <div class="card res" aria-hidden="true">
+                <small>Contoh hasil</small>
+                <h3>Auditori</h3>
+                <p>Kamu paling mudah paham lewat mendengar, menjelaskan, dan berdiskusi.</p>
+                <div style="margin-top:14px">
+                    <div class="bar"><span>Auditori</span><i><b style="width:63%"></b></i><span>63%</span></div>
+                    <div class="bar"><span>Visual</span><i><b style="width:25%"></b></i><span>25%</span></div>
+                    <div class="bar"><span>Kinestetik</span><i><b style="width:12%"></b></i><span>12%</span></div>
+                </div>
             </div>
-        </section>
+        </header>
 
-        <section class="wrap section">
-            <h2>Tiga gaya belajar, satu yang paling cocok</h2>
-            <p class="sub">Kebanyakan orang punya campuran. Kuis ini menunjukkan kecenderunganmu yang paling kuat.</p>
-            <div class="grid3">
-                <div class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
-                            <circle cx="12" cy="12" r="3" />
-                        </svg></span>
-                    <h3>Visual</h3>
-                    <p>Paham lewat gambar, warna, diagram, dan catatan yang tertata.</p>
+        <section class="sec">
+            <h2>Kamu mungkin pernah merasa begini</h2>
+            <p class="sub">Masalahnya sering bukan malas atau kurang pintar. Bisa jadi cara belajarmu belum cocok.</p>
+            <div class="grid">
+                <div class="card">
+                    <p class="quote">“Sudah baca berkali-kali, tetap lupa.”</p>
                 </div>
-                <div class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
-                            <rect x="3" y="14" width="4" height="6" rx="1.5" />
-                            <rect x="17" y="14" width="4" height="6" rx="1.5" />
-                        </svg></span>
-                    <h3>Auditori</h3>
-                    <p>Paham lewat mendengar, menjelaskan, dan berdiskusi.</p>
+                <div class="card">
+                    <p class="quote">“Teman belajar pakai cara A dan nilainya bagus, aku ikut, malah bingung.”</p>
                 </div>
-                <div class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4z" />
-                            <path d="M14 7l3 3" />
-                        </svg></span>
-                    <h3>Kinestetik</h3>
-                    <p>Paham lewat praktik, bergerak, dan mencoba langsung.</p>
+                <div class="card">
+                    <p class="quote">“Mau belajar lebih efektif, tapi tidak tahu mulai dari mana.”</p>
                 </div>
             </div>
         </section>
 
-        <section class="wrap section">
+        <section class="sec">
+            <h2>Yang kamu dapat</h2>
+            <p class="sub">Bukan teori panjang, tapi hasil yang bisa langsung dipakai.</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Kenal cara belajarmu</h3>
+                    <p>Lihat kecenderunganmu dalam bentuk persentase, bukan sekadar satu label.</p>
+                </div>
+                <div class="card">
+                    <h3>Tips yang siap dicoba</h3>
+                    <p>Setiap hasil disertai saran belajar singkat yang bisa dimulai malam ini.</p>
+                </div>
+                <div class="card">
+                    <h3>Cepat dan ringan</h3>
+                    <p>8 pertanyaan, sekitar 3 menit, tanpa membuat akun.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec">
             <h2>Cara kerjanya</h2>
-            <p class="sub">Tiga langkah, tanpa daftar akun.</p>
-            <ol class="steps grid3">
-                <li class="card"><b>Jawab 8 pertanyaan</b><span>Pilih yang paling sering kamu lakukan, bukan yang
-                        terdengar paling benar.</span></li>
-                <li class="card"><b>Isi nama dan email</b><span>Supaya hasilnya bisa ditampilkan dengan namamu.</span>
-                </li>
-                <li class="card"><b>Baca hasil dan tips</b><span>Lengkap dengan saran belajar yang cocok untukmu.</span>
-                </li>
+            <p class="sub">Tiga langkah dari buka halaman sampai tahu hasilnya.</p>
+            <ol class="steps grid">
+                <li class="card"><b>Jawab 8 pertanyaan</b><span style="color:var(--mut);font-size:16px">Pilih yang
+                        paling sering kamu lakukan, bukan yang terdengar paling benar.</span></li>
+                <li class="card"><b>Isi nama dan email</b><span style="color:var(--mut);font-size:16px">Supaya hasilnya
+                        bisa ditampilkan dengan namamu.</span></li>
+                <li class="card"><b>Baca hasil dan tips</b><span style="color:var(--mut);font-size:16px">Lihat gaya
+                        belajarmu dan saran yang cocok untukmu.</span></li>
             </ol>
         </section>
 
-        <section class="wrap">
+        <section>
             <div class="band">
                 <h2>Siap kenal caramu belajar?</h2>
                 <p>Cuma butuh sekitar 3 menit.</p>
                 <a class="btn hl" href="kuis.html">Mulai kuis</a>
             </div>
         </section>
-    </main>
 
-    <footer class="wrap">BelajarPas adalah produk fiktif untuk latihan. Data yang diisi tidak disimpan atau dikirim ke
-        mana pun.</footer>
+        <footer>BelajarPas adalah produk fiktif untuk latihan. Hasil kuis adalah titik awal untuk mencoba cara belajar
+            baru, bukan diagnosis.</footer>
+    </div>
 </body>
 
 </html>
